@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Máquina de Lavar Interativa</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <h1>Máquina de Lavar Roupas</h1>
+
+  <div id="container-principal">
+    <div id="maquina">
+      <div id="teto"></div>
+
+      <div id="porta" title="Clique para abrir/fechar">ABRIR</div>
+
+      <div id="tanque">
+        <div id="aguaInterna"></div>
+      </div>
+
+      <!-- Roupas dentro da máquina ficam aqui -->
+      <div id="roupasNaMaquina"></div>
+
+      <div id="botoes">
+        <button id="btnLigar" class="btn verde">Ligar</button>
+        <button id="btnDesligar" class="btn vermelho">Desligar</button>
+        <button id="btnTempo" class="btn amarelo">Tempo</button>
+
+        <button id="btnCiclo1" class="btn azul">Ciclo 1</button>
+        <button id="btnCiclo2" class="btn azul">Ciclo 2</button>
+      </div>
+
+      <div id="tempoInput" style="display:none;">
+        <label>Tempo (segundos):</label>
+        <input type="number" id="tempoLavagem" min="1" max="60" value="5" />
+      </div>
+    </div>
+
+    <div id="cestos">
+      <div id="cesto-sujas" class="cesto">
+        <h3>Roupas Sujas</h3>
+        <div class="roupa" draggable="true">👕</div>
+        <div class="roupa" draggable="true">👖</div>
+        <div class="roupa" draggable="true">🧦</div>
+        <div class="roupa" draggable="true">🧥</div>
+        <div class="roupa" draggable="true">👗</div>
+      </div>
+
+      <div id="cesto-limpas" class="cesto">
+        <h3>Roupas Limpas</h3>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
